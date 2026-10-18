@@ -5,7 +5,7 @@ export const siteData = {
   location: "Edmonton, Alberta",
   serviceArea: "Edmonton and surrounding areas",
 
-  email: "infintylights21@gmail.com",
+  email: "infinitylights21@gmail.com",
 
   phonePrimary: "780-708-4371",
   phoneSecondary: "780-599-5657",
