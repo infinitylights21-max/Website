@@ -61,8 +61,17 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="mx-auto mt-10 max-w-7xl border-t border-white/10 pt-6 text-sm text-slate-500">
-        © {new Date().getFullYear()} Infinity Lighting. All rights reserved.
+      <div className="mx-auto mt-10 flex max-w-7xl flex-col gap-3 border-t border-white/10 pt-6 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+        <p>
+          © {new Date().getFullYear()} Infinity Lighting. All rights reserved.
+        </p>
+
+        <a
+          href="/privacy-policy"
+          className="transition hover:text-amber-300"
+        >
+          Privacy Policy
+        </a>
       </div>
     </footer>
   );

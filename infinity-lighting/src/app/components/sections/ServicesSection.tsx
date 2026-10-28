@@ -113,11 +113,6 @@ export default function ServicesSection() {
             </article>
           ))}
         </div>
-
-        <p className="mt-6 text-sm leading-6 text-slate-400">
-          More real project photos can be added here when the client provides
-          completed installation images.
-        </p>
       </div>
     </section>
   );
